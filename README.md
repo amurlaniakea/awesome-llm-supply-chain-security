@@ -122,6 +122,13 @@ Contributions are always welcome. Please follow the [Contribution Guidelines](ht
 - **[CVE-2023-49785]** Hacking AI Chatbots for fun and learning - Analyzing an unauthenticated SSRF and reflected XSS in ChatGPT-Next-Web (CVE-2023-49785) [[Link]](https://www.vicarius.io/vsociety/posts/hacking-ai-chatbots-for-fun-and-learning-analyzing-an-unauthenticated-ssrf-and-reflected-xss-in-chatgpt-next-web-cve-2023-49785)
 to be continued...
 
+## Tools
+
+*Open-source tools for defending against LLM supply chain attacks, including tool description poisoning and agentic prompt injection.*
+
+- [agent-fixer-stage](https://github.com/amurlaniakea/agent-fixer-stage) — Sub-millisecond terminal-stage output verification middleware to neutralize indirect prompt injections and data exfiltration attempts from compromised MCP tool interactions.
+- [mcp-core-defense](https://github.com/amurlaniakea/mcp-core-defense) — Client-side security gatekeeper that audits MCP `tools/list` metadata to protect against Tool Description Poisoning (OWASP MCP03:2025).
+
 ## Contribution
 
 Any contribution to make this list more comprehensive (adding papers, talks, reports, and CVEs etc.) is always welcome. Please feel free to open an issue or a PR.
